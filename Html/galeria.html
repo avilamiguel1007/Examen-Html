@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+
+<!-- Indica que el documento utiliza HTML5 -->
+<html lang="es">
+
+<head>
+
+    <!-- Permite utilizar caracteres especiales, acentos y la letra ñ -->
+    <meta charset="UTF-8">
+
+    <!-- Adapta el ancho de la página al tamaño de la pantalla del dispositivo -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Define el título que aparece en la pestaña del navegador -->
+    <title>Galería | VetCare</title>
+
+
+    <!-- =========================================
+         CONEXIÓN CON BOOTSTRAP
+         ========================================= -->
+
+    <!-- Importa la hoja de estilos de Bootstrap 5.3.3.
+         Permite utilizar componentes y clases prediseñadas,
+         como botones, márgenes y alineación de elementos -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+
+    <!-- =========================================
+         CONEXIÓN CON CSS PROPIO
+         ========================================= -->
+
+    <!-- Vincula el archivo estilos.css que contiene
+         los estilos personalizados de VetCare.
+         ../ permite regresar a la carpeta principal
+         y acceder a la carpeta Css -->
+    <link rel="stylesheet" href="../Css/estilos.css">
+
+</head>
+
+
+<!-- =============================================
+     CUERPO PRINCIPAL DEL DOCUMENTO
+     ============================================= -->
+
+<body>
+
+
+    <!-- =========================================
+         1. ENCABEZADO Y MENÚ DE NAVEGACIÓN
+         ========================================= -->
+
+    <!-- Encabezado principal que contiene el logotipo,
+         los enlaces de navegación y el botón de citas -->
+    <header class="header">
+
+
+        <!-- Logotipo de VetCare.
+             Al hacer clic, el usuario regresa a la página principal -->
+        <a href="index.html" class="logo">
+
+            <!-- El elemento span permite aplicar un color diferente
+                 a la palabra CARE mediante los estilos CSS -->
+            VET<span>CARE</span>
+
+        </a>
+
+
+        <!-- =====================================
+             MENÚ DE NAVEGACIÓN
+             ===================================== -->
+
+        <!-- Contiene los enlaces que permiten desplazarse
+             entre las diferentes páginas del sitio web -->
+        <nav class="menu">
+
+            <!-- Enlace hacia la página principal -->
+            <a href="index.html">Inicio</a>
+
+            <!-- Enlace hacia la información de la veterinaria -->
+            <a href="nosotros.html">Nosotros</a>
+
+            <!-- Enlace hacia el catálogo de servicios -->
+            <a href="servicios.html">Servicios</a>
+
+            <!-- Enlace hacia la galería de imágenes.
+                 La clase activo identifica la página actual -->
+            <a href="galeria.html" class="activo">Galería</a>
+
+            <!-- Enlace hacia la página de contacto -->
+            <a href="contacto.html">Contacto</a>
+
+        </nav>
+
+
+        <!-- Botón de Bootstrap que dirige al formulario
+             para solicitar una cita veterinaria.
+             btn establece el diseño de botón,
+             btn-info aplica un fondo azul claro
+             y text-white establece el texto blanco -->
+        <a href="contacto.html" class="btn btn-info text-white">
+            Agendar cita
+        </a>
+
+
+    <!-- Cierre del encabezado -->
+    </header>
+
+
+    <!-- =========================================
+         2. CONTENIDO PRINCIPAL
+         ========================================= -->
+
+    <!-- main identifica el contenido principal de la página -->
+    <main>
+
+
+        <!-- =====================================
+             3. BANNER DE LA GALERÍA
+             ===================================== -->
+
+        <!-- Sección superior que presenta el título
+             y la descripción de la galería.
+             La clase banner-pagina aplica un fondo
+             degradado y centra el contenido -->
+        <section class="banner-pagina">
+
+            <!-- Título principal de la página -->
+            <h1>Nuestra galería</h1>
+
+            <!-- Descripción de las fotografías que se muestran -->
+            <p>Conoce a algunos de nuestros amigos y pacientes.</p>
+
+        <!-- Cierre del banner -->
+        </section>
+
+
+        <!-- =====================================
+             4. SECCIÓN DE FOTOGRAFÍAS
+             ===================================== -->
+
+        <!-- Sección que contiene todas las imágenes
+             de perros, gatos y otras mascotas.
+             La clase seccion agrega espacios verticales -->
+        <section class="seccion">
+
+
+            <!-- Contenedor que centra el contenido
+                 y limita su ancho mediante CSS -->
+            <div class="contenedor">
+
+
+                <!-- Título y descripción de la galería -->
+                <div class="seccion-titulo">
+
+                    <!-- Encabezado secundario de la galería -->
+                    <h2>Momentos especiales</h2>
+
+                    <!-- Texto descriptivo de las fotografías -->
+                    <p>
+                        Cada mascota merece atención, cariño y una vida saludable.
+                    </p>
+
+                <!-- Cierre del título de la sección -->
+                </div>
+
+
+                <!-- =================================
+                     5. CUADRÍCULA DE IMÁGENES
+                     ================================= -->
+
+                <!-- Contenedor que organiza las fotografías
+                     utilizando CSS Grid.
+                     La clase galeria permite mostrar las imágenes
+                     en tres columnas, dos en tablets y una en celulares -->
+                <div class="galeria">
+
+
+                    <!-- PRIMERA IMAGEN: PERRO 1 -->
+
+                    <!-- Muestra la fotografía del primer perro.
+                         src indica la ubicación del archivo PNG.
+                         alt proporciona una descripción alternativa
+                         para lectores de pantalla o cuando la imagen falla -->
+                    <img src="../Imagenes/perro1.webp"
+                         alt="Perro durante una consulta veterinaria">
+
+
+                    <!-- SEGUNDA IMAGEN: GATO 1 -->
+
+                    <!-- Muestra la fotografía del primer gato.
+                         La ruta indica que la imagen se encuentra
+                         dentro de la carpeta Imagenes -->
+                    <img src="../Imagenes/gato1.webp"
+                         alt="Gato recibiendo atención veterinaria">
+
+
+                    <!-- TERCERA IMAGEN: PERRO 2 -->
+
+                    <!-- Muestra la fotografía del segundo perro
+                         atendido en la clínica veterinaria -->
+                    <img src="../Imagenes/perro2.webp"
+                         alt="Perro en la clínica veterinaria">
+
+
+                    <!-- CUARTA IMAGEN: GATO 2 -->
+
+                    <!-- Muestra la fotografía del segundo gato
+                         durante una revisión médica -->
+                    <img src="../Imagenes/gato2.webp"
+                         alt="Gato durante una revisión médica">
+
+
+                    <!-- QUINTA IMAGEN: PERRO 3 -->
+
+                    <!-- Muestra la fotografía del tercer perro
+                         como parte de la galería de pacientes -->
+                    <img src="../Imagenes/perro3.webp"
+                         alt="Perro después de recibir cuidados">
+
+
+                    <!-- SEXTA IMAGEN: MASCOTAS -->
+
+                    <!-- Muestra una fotografía grupal de diferentes
+                         animales atendidos en VetCare -->
+                    <img src="../Imagenes/mascotas.webp"
+                         alt="Diferentes mascotas de la clínica">
+
+
+                <!-- Cierre del contenedor de fotografías -->
+                </div>
+
+
+            <!-- Cierre del contenedor principal -->
+            </div>
+
+
+        <!-- Cierre de la sección de galería -->
+        </section>
+
+
+        <!-- =====================================
+             6. MENSAJE FINAL E INVITACIÓN
+             ===================================== -->
+
+        <!-- Sección que contiene un mensaje institucional
+             y un enlace para solicitar una visita.
+             text-center de Bootstrap centra el contenido.
+             El estilo en línea establece un fondo azul claro -->
+        <section class="seccion text-center"
+                 style="background-color: #edf6f7;">
+
+
+            <!-- Contenedor que centra y limita el ancho del contenido -->
+            <div class="contenedor">
+
+
+                <!-- Mensaje principal de la sección -->
+                <h2 style="color: #123b50;">
+                    ¡Nos encanta cuidar de ellos!
+                </h2>
+
+
+                <!-- Descripción que invita al usuario
+                     a conocer los servicios de la veterinaria.
+                     mt-3 agrega margen superior y mb-4 margen inferior -->
+                <p class="mt-3 mb-4">
+                    Permítenos formar parte del cuidado de tu mascota.
+                </p>
+
+
+                <!-- Botón personalizado que dirige al usuario
+                     hacia la página de contacto para solicitar una cita -->
+                <a href="contacto.html" class="btn-vetcare">
+                    Agenda una visita
+                </a>
+
+
+            <!-- Cierre del contenedor -->
+            </div>
+
+
+        <!-- Cierre de la sección final -->
+        </section>
+
+
+    <!-- Cierre del contenido principal -->
+    </main>
+
+
+    <!-- =========================================
+         7. PIE DE PÁGINA
+         ========================================= -->
+
+    <!-- Footer contiene la información institucional
+         que aparece al final de la página.
+         La clase footer aplica el fondo azul y centra los textos -->
+    <footer class="footer">
+
+
+        <!-- Nombre de la clínica veterinaria -->
+        <p>
+            <strong>VetCare - Clínica Veterinaria</strong>
+        </p>
+
+
+        <!-- Mensaje que representa el compromiso de la empresa -->
+        <p>
+            Comprometidos con la salud y felicidad de tus mascotas.
+        </p>
+
+
+        <!-- Muestra el símbolo de derechos reservados.
+             El elemento span tiene la clase anio-actual
+             para que JavaScript coloque automáticamente
+             el año actual -->
+        <p>
+            &copy;
+            <span class="anio-actual"></span>
+            VetCare. Todos los derechos reservados.
+        </p>
+
+
+    <!-- Cierre del pie de página -->
+    </footer>
+
+
+    <!-- =========================================
+         8. CONEXIÓN CON JAVASCRIPT DE BOOTSTRAP
+         ========================================= -->
+
+    <!-- Importa las funciones de Bootstrap necesarias
+         para utilizar sus componentes interactivos -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- =========================================
+         9. CONEXIÓN CON JAVASCRIPT PROPIO
+         ========================================= -->
+
+    <!-- Vincula el archivo script.js de VetCare.
+         Se utiliza para ejecutar las funciones generales
+         del sitio, como actualizar el año del pie de página.
+
+         ../ permite regresar a la carpeta principal
+         y acceder a la carpeta Javascript -->
+    <script src="../Javascript/config.js"></script>
+    <script src="../Javascript/script.js"></script>
+
+
+<!-- Cierre del cuerpo del documento -->
+</body>
+
+
+<!-- Cierre del documento HTML -->
+</html>

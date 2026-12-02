@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<!-- ========================================= -->
+<!-- CONFIGURACIÓN GENERAL DEL DOCUMENTO -->
+<!-- ========================================= -->
+
+<head>
+
+    <!-- Define la codificación de caracteres para mostrar correctamente acentos y ñ -->
+    <meta charset="UTF-8">
+
+    <!-- Permite adaptar el diseño a diferentes tamaños de pantalla -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>Servicios | VetCare</title>
+
+    <!-- Bootstrap CSS:
+         importa los estilos prediseñados de Bootstrap versión 5.3.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Estilos propios:
+         conecta la hoja de estilos personalizada de VetCare.
+         ../ permite salir de la carpeta Html y acceder a Css. -->
+    <link rel="stylesheet" href="../Css/estilos.css">
+
+</head>
+
+<body>
+
+    <!-- ========================================= -->
+    <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+    <!-- ========================================= -->
+
+    <!-- header contiene el logotipo, el menú y el botón de contacto -->
+    <header class="header">
+
+        <!-- Logotipo de VetCare.
+             El enlace permite regresar a la página principal.
+             span permite aplicar un estilo diferente a la palabra CARE. -->
+        <a href="index.html" class="logo">
+            VET<span>CARE</span>
+        </a>
+
+        <!-- nav agrupa los enlaces para navegar entre las páginas del sitio -->
+        <nav class="menu">
+
+            <!-- Enlace a la página principal -->
+            <a href="index.html">Inicio</a>
+
+            <!-- Enlace a la página Nosotros -->
+            <a href="nosotros.html">Nosotros</a>
+
+            <!-- Enlace a la página actual.
+                 La clase activo permite resaltarla visualmente en el menú. -->
+            <a href="servicios.html" class="activo">Servicios</a>
+
+            <!-- Enlace a la galería de imágenes -->
+            <a href="galeria.html">Galería</a>
+
+            <!-- Enlace a la página de contacto -->
+            <a href="contacto.html">Contacto</a>
+
+        </nav>
+
+        <!-- Botón que dirige al usuario a la página de contacto.
+             btn, btn-info y text-white son clases de Bootstrap. -->
+        <a href="contacto.html" class="btn btn-info text-white">
+            Agendar cita
+        </a>
+
+    </header>
+
+
+    <!-- ========================================= -->
+    <!-- CONTENIDO PRINCIPAL -->
+    <!-- ========================================= -->
+
+    <!-- main identifica el contenido principal de esta página -->
+    <main>
+
+        <!-- ========================================= -->
+        <!-- BANNER DE LA PÁGINA -->
+        <!-- ========================================= -->
+
+        <!-- banner-pagina es una clase personalizada que define
+             el diseño del banner mediante CSS -->
+        <section class="banner-pagina">
+
+            <!-- Título principal de la página -->
+            <h1>Nuestros servicios</h1>
+
+            <!-- Texto descriptivo que acompaña al título -->
+            <p>Cuidado integral para la salud de tus mascotas.</p>
+
+        </section>
+
+
+        <!-- ========================================= -->
+        <!-- CATÁLOGO DE SERVICIOS -->
+        <!-- ========================================= -->
+
+        <!-- Sección donde se presentan los servicios veterinarios -->
+        <section class="seccion">
+
+            <!-- Contenedor que centra y limita el ancho del contenido -->
+            <div class="contenedor">
+
+                <!-- Encabezado de la sección de servicios -->
+                <div class="seccion-titulo">
+
+                    <h2>¿Qué podemos ofrecerte?</h2>
+
+                    <p>
+                        Contamos con diferentes servicios para el cuidado
+                        y bienestar de tus animales.
+                    </p>
+
+                </div>
+
+                <!-- Contenedor de tarjetas.
+                     La clase tarjetas organiza las tarjetas mediante CSS,
+                     utilizando las propiedades de distribución definidas en estilos.css. -->
+                <div class="tarjetas">
+
+
+                    <!-- ========================================= -->
+                    <!-- SERVICIO 1: CONSULTA MÉDICA -->
+                    <!-- ========================================= -->
+
+                    <!-- article representa un bloque independiente de contenido -->
+                    <article class="tarjeta">
+
+                        <!-- Imagen del servicio.
+                             src indica la ubicación del archivo.
+                             alt describe la imagen para mejorar la accesibilidad. -->
+                        <img src="../Imagenes/consulta.webp"
+                             alt="Consulta médica veterinaria">
+
+                        <!-- Contenedor del título, descripción y botón -->
+                        <div class="tarjeta-contenido">
+
+                            <!-- Nombre del servicio -->
+                            <h3>Consulta médica</h3>
+
+                            <!-- Descripción del servicio -->
+                            <p>
+                                Evaluación general de la salud de tu mascota,
+                                diagnóstico y recomendaciones médicas.
+                            </p>
+
+                            <!-- Botón que dirige al formulario de contacto -->
+                            <a href="contacto.html" class="btn-vetcare">
+                                Solicitar servicio
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ========================================= -->
+                    <!-- SERVICIO 2: VACUNACIÓN -->
+                    <!-- ========================================= -->
+
+                    <article class="tarjeta">
+
+                        <!-- Imagen representativa de la vacunación -->
+                        <img src="../Imagenes/vacunacion.webp"
+                             alt="Vacunación de perros y gatos">
+
+                        <div class="tarjeta-contenido">
+
+                            <h3>Vacunación</h3>
+
+                            <p>
+                                Aplicación de vacunas para prevenir
+                                enfermedades y proteger su salud.
+                            </p>
+
+                            <!-- Enlace para solicitar este servicio -->
+                            <a href="contacto.html" class="btn-vetcare">
+                                Solicitar servicio
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ========================================= -->
+                    <!-- SERVICIO 3: ESTÉTICA ANIMAL -->
+                    <!-- ========================================= -->
+
+                    <article class="tarjeta">
+
+                        <!-- Imagen representativa del servicio de estética -->
+                        <img src="../Imagenes/estetica.webp"
+                             alt="Baño y estética para mascotas">
+
+                        <div class="tarjeta-contenido">
+
+                            <h3>Estética animal</h3>
+
+                            <p>
+                                Baño, corte de pelo, limpieza y cuidado
+                                general del pelaje.
+                            </p>
+
+                            <!-- Enlace para solicitar este servicio -->
+                            <a href="contacto.html" class="btn-vetcare">
+                                Solicitar servicio
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ========================================= -->
+                    <!-- SERVICIO 4: DESPARASITACIÓN -->
+                    <!-- ========================================= -->
+
+                    <article class="tarjeta">
+
+                        <!-- Imagen representativa de la atención preventiva -->
+                        <img src="../Imagenes/desparasitacion.webp"
+                             alt="Atención veterinaria preventiva">
+
+                        <div class="tarjeta-contenido">
+
+                            <h3>Desparasitación</h3>
+
+                            <p>
+                                Tratamientos preventivos para proteger
+                                a las mascotas contra parásitos.
+                            </p>
+
+                            <!-- Enlace para solicitar este servicio -->
+                            <a href="contacto.html" class="btn-vetcare">
+                                Solicitar servicio
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ========================================= -->
+                    <!-- SERVICIO 5: CIRUGÍA VETERINARIA -->
+                    <!-- ========================================= -->
+
+                    <article class="tarjeta">
+
+                        <!-- Imagen representativa de un procedimiento quirúrgico -->
+                        <img src="../Imagenes/cirugia.webp"
+                             alt="Procedimiento quirúrgico veterinario">
+
+                        <div class="tarjeta-contenido">
+
+                            <h3>Cirugía veterinaria</h3>
+
+                            <p>
+                                Procedimientos quirúrgicos bajo valoración
+                                y supervisión veterinaria.
+                            </p>
+
+                            <!-- Enlace para solicitar este servicio -->
+                            <a href="contacto.html" class="btn-vetcare">
+                                Solicitar servicio
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ========================================= -->
+                    <!-- SERVICIO 6: ATENCIÓN DE URGENCIAS -->
+                    <!-- ========================================= -->
+
+                    <article class="tarjeta">
+
+                        <!-- Imagen representativa de la atención de emergencias -->
+                        <img src="../Imagenes/urgencias.webp"
+                             alt="Atención veterinaria de emergencia">
+
+                        <div class="tarjeta-contenido">
+
+                            <h3>Atención de urgencias</h3>
+
+                            <p>
+                                Atención inicial para situaciones que
+                                requieren valoración veterinaria inmediata.
+                            </p>
+
+                            <!-- Enlace para solicitar este servicio -->
+                            <a href="contacto.html" class="btn-vetcare">
+                                Solicitar servicio
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================= -->
+        <!-- INVITACIÓN A AGENDAR UNA CITA -->
+        <!-- ========================================= -->
+
+        <!-- Sección final que invita al usuario a contactar con la clínica.
+             text-center centra el contenido mediante Bootstrap.
+             El atributo style establece el color de fondo directamente. -->
+        <section class="seccion text-center"
+                 style="background-color: #edf6f7;">
+
+            <div class="contenedor">
+
+                <!-- Título de la invitación.
+                     El color se establece directamente mediante CSS en línea. -->
+                <h2 style="color: #123b50;">
+                    Agenda el servicio que necesitas
+                </h2>
+
+                <!-- Texto complementario.
+                     mt-3 agrega margen superior y mb-4 margen inferior. -->
+                <p class="mt-3 mb-4">
+                    Nuestro equipo está listo para atender a tu mascota.
+                </p>
+
+                <!-- Botón que dirige a la página de contacto -->
+                <a href="contacto.html" class="btn-vetcare">
+                    Agendar cita
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========================================= -->
+    <!-- PIE DE PÁGINA -->
+    <!-- ========================================= -->
+
+    <!-- footer contiene la información institucional y los derechos de autor -->
+    <footer class="footer">
+
+        <!-- Nombre de la clínica resaltado en negritas -->
+        <p><strong>VetCare - Clínica Veterinaria</strong></p>
+
+        <!-- Frase institucional -->
+        <p>Comprometidos con la salud y felicidad de tus mascotas.</p>
+
+        <!-- Derechos de autor.
+             &copy; representa el símbolo ©.
+             El span será actualizado mediante JavaScript con el año actual. -->
+        <p>&copy; <span class="anio-actual"></span> VetCare. Todos los derechos reservados.</p>
+
+    </footer>
+
+
+    <!-- ========================================= -->
+    <!-- ARCHIVOS JAVASCRIPT -->
+    <!-- ========================================= -->
+
+    <!-- Bootstrap JavaScript:
+         importa las funciones necesarias para los componentes interactivos.
+         bundle incluye Popper. -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript propio:
+         conecta las funciones desarrolladas para VetCare,
+         incluyendo la actualización automática del año y las validaciones del formulario. -->
+    <script src="../Javascript/config.js"></script>
+    <script src="../Javascript/script.js"></script>
+
+</body>
+</html>

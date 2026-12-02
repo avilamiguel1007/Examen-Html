@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+
+<!-- Indica que el documento utiliza HTML5 -->
+
+<html lang="es">
+
+<head>
+
+    <!-- Permite utilizar caracteres especiales como ñ y acentos -->
+    <meta charset="UTF-8">
+
+    <!-- Configura el ancho de la página para adaptarse al dispositivo -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Define el título que aparece en la pestaña del navegador -->
+    <title>Contacto | VetCare</title>
+
+    <!-- =========================================
+         CONEXIÓN CON BOOTSTRAP
+         ========================================= -->
+
+    <!-- Importa la hoja de estilos de Bootstrap para utilizar
+         sus componentes, botones y clases prediseñadas -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- =========================================
+         CONEXIÓN CON CSS PROPIO
+         ========================================= -->
+
+    <!-- Vincula el archivo estilos.css que contiene
+         los diseños personalizados de VetCare.
+         ../ permite regresar a la carpeta principal
+         y entrar a la carpeta Css -->
+    <link rel="stylesheet" href="../Css/estilos.css">
+
+</head>
+
+<!-- =============================================
+     CUERPO PRINCIPAL DEL DOCUMENTO
+     ============================================= -->
+
+<body>
+
+    <!-- =========================================
+         1. ENCABEZADO Y MENÚ DE NAVEGACIÓN
+         ========================================= -->
+
+    <!-- El encabezado contiene el logotipo,
+         los enlaces de navegación y el botón de citas -->
+    <header class="header">
+
+        <!-- Logotipo de VetCare.
+             Al hacer clic, el usuario regresa a Inicio -->
+        <a href="index.html" class="logo">
+
+            <!-- El elemento span permite dar un color diferente
+                 a la palabra CARE mediante CSS -->
+            VET<span>CARE</span>
+
+        </a>
+
+        <!-- Menú principal que conecta las cinco páginas
+             independientes del sitio web -->
+        <nav class="menu">
+
+            <!-- Enlace hacia la página principal -->
+            <a href="index.html">Inicio</a>
+
+            <!-- Enlace hacia la información de la veterinaria -->
+            <a href="nosotros.html">Nosotros</a>
+
+            <!-- Enlace hacia el catálogo de servicios -->
+            <a href="servicios.html">Servicios</a>
+
+            <!-- Enlace hacia la galería de fotografías -->
+            <a href="galeria.html">Galería</a>
+
+            <!-- Enlace hacia la página de contacto.
+                 La clase activo identifica la página actual -->
+            <a href="contacto.html" class="activo">Contacto</a>
+
+        </nav>
+
+        <!-- Botón de Bootstrap que dirige al formulario de citas.
+             La clase btn aplica el diseño de botón,
+             btn-info establece el color y text-white el texto blanco -->
+        <a href="contacto.html" class="btn btn-info text-white">
+            Agendar cita
+        </a>
+
+    </header>
+
+    <!-- =========================================
+         2. CONTENIDO PRINCIPAL DE LA PÁGINA
+         ========================================= -->
+
+    <!-- main identifica el contenido principal del documento -->
+    <main>
+
+        <!-- =====================================
+             3. BANNER DE CONTACTO
+             ===================================== -->
+
+        <!-- Sección superior que presenta el título
+             y una breve descripción de la página -->
+        <section class="banner-pagina">
+
+            <!-- Título principal de la página -->
+            <h1>Contáctanos</h1>
+
+            <!-- Texto descriptivo para invitar al usuario
+                 a comunicarse con la veterinaria -->
+            <p>Estamos listos para atender a tu mascota.</p>
+
+        </section>
+
+        <!-- =====================================
+             4. INFORMACIÓN DE CONTACTO
+             ===================================== -->
+
+        <!-- Sección que contiene los datos de contacto
+             y el formulario para solicitar una cita -->
+        <section class="seccion">
+
+            <!-- Contenedor que centra el contenido
+                 y limita su ancho mediante CSS -->
+            <div class="contenedor">
+
+                <!-- Título y descripción de la información de contacto -->
+                <div class="seccion-titulo">
+
+                    <!-- Encabezado de la sección -->
+                    <h2>Información de contacto</h2>
+
+                    <!-- Descripción de los medios de contacto -->
+                    <p>Comunícate con nosotros o solicita una cita.</p>
+
+                </div>
+
+                <!-- =================================
+                     5. TARJETAS DE INFORMACIÓN
+                     ================================= -->
+
+                <!-- Contenedor que organiza las tarjetas
+                     utilizando Flexbox desde el archivo CSS -->
+                <div class="contacto-info">
+
+                    <!-- Primera tarjeta: número telefónico -->
+                    <article class="contacto-card">
+
+                        <!-- Título del dato de contacto -->
+                        <h3>Teléfono</h3>
+
+                        <!-- Número telefónico de la veterinaria -->
+                        <p>55 1234 5678</p>
+
+                    </article>
+
+                    <!-- Segunda tarjeta: correo electrónico -->
+                    <article class="contacto-card">
+
+                        <!-- Título del dato de contacto -->
+                        <h3>Correo</h3>
+
+                        <!-- Dirección de correo de la veterinaria -->
+                        <p>contacto@vetcare.com</p>
+
+                    </article>
+
+                    <!-- Tercera tarjeta: horario de atención -->
+                    <article class="contacto-card">
+
+                        <!-- Título del horario -->
+                        <h3>Horario</h3>
+
+                        <!-- Días de atención -->
+                        <p>Lunes a sábado</p>
+
+                        <!-- Horario de apertura y cierre -->
+                        <p>09:00 a 19:00 hrs.</p>
+
+                    </article>
+
+                </div>
+
+                <!-- =================================
+                     6. TÍTULO DEL FORMULARIO
+                     ================================= -->
+
+                <!-- Se utiliza mt-5 de Bootstrap para agregar
+                     un margen superior al contenedor -->
+                <div class="seccion-titulo mt-5">
+
+                    <!-- Título del formulario de reservación -->
+                    <h2>Agenda una cita</h2>
+
+                    <!-- Instrucción para el usuario -->
+                    <p>Completa los siguientes datos.</p>
+
+                </div>
+
+                <!-- =================================
+                     7. FORMULARIO DE RESERVACIÓN
+                     ================================= -->
+
+                <!-- Formulario que recopila los datos del propietario
+                     y de su mascota.
+
+                     id permite identificarlo desde JavaScript.
+                     class formulario aplica los estilos personalizados. -->
+                <form class="formulario" id="formularioCita">
+
+                    <!-- CAMPO 1: NOMBRE DEL PROPIETARIO -->
+
+                    <!-- label identifica el campo correspondiente.
+                         El atributo for lo relaciona con el input
+                         que tiene el mismo identificador -->
+                    <label for="propietario">
+                        Nombre del propietario
+                    </label>
+
+                    <!-- Campo para capturar el nombre del propietario.
+                         id permite identificarlo desde JavaScript.
+                         name identifica el dato del formulario.
+                         required obliga a completar este campo.
+                         minlength y maxlength establecen los límites de caracteres. -->
+                    <input
+                        type="text"
+                        id="propietario"
+                        name="propietario"
+                        placeholder="Escribe tu nombre"
+                        required
+                        minlength="3"
+                        maxlength="60">
+
+                    <!-- CAMPO 2: NOMBRE DE LA MASCOTA -->
+
+                    <!-- Etiqueta que identifica el nombre de la mascota -->
+                    <label for="mascota">
+                        Nombre de la mascota
+                    </label>
+
+                    <!-- Campo de texto para registrar el nombre del animal -->
+                    <input type="text"
+                           id="mascota"
+                           name="mascota"
+                           placeholder="Nombre de tu mascota"
+                           required
+                           minlength="2"
+                           maxlength="40">
+
+                    <!-- CAMPO 3: ESPECIE DE LA MASCOTA -->
+
+                    <!-- Etiqueta que identifica la selección de especie -->
+                    <label for="especie">
+                        Tipo de mascota
+                    </label>
+
+                    <!-- Lista desplegable para seleccionar el tipo de animal.
+                         required obliga a seleccionar una opción válida -->
+                    <select id="especie" name="especie" required>
+
+                        <!-- Opción inicial sin valor para solicitar
+                             que el usuario realice una selección -->
+                        <option value="">Selecciona una opción</option>
+
+                        <!-- Opciones disponibles para seleccionar -->
+                        <option value="Perro">Perro</option>
+                        <option value="Gato">Gato</option>
+                        <option value="Ave">Ave</option>
+                        <option value="Conejo">Conejo</option>
+                        <option value="Otro">Otro</option>
+
+                    </select>
+
+                    <!-- CAMPO 4: CORREO ELECTRÓNICO -->
+
+                    <!-- Etiqueta del campo de correo -->
+                    <label for="correo">
+                        Correo electrónico
+                    </label>
+
+                    <!-- Campo de tipo email.
+                         El navegador verifica que tenga un formato
+                         básico de dirección de correo electrónico -->
+                    <input type="email"
+                           id="correo"
+                           name="correo"
+                           placeholder="ejemplo@correo.com"
+                           required>
+
+                    <!-- CAMPO 5: NÚMERO TELEFÓNICO -->
+
+                    <!-- Etiqueta del campo de teléfono -->
+                    <label for="telefono">
+                        Número telefónico
+                    </label>
+
+                    <!-- Campo para introducir el teléfono.
+                         type tel permite introducir números telefónicos.
+                         pattern establece que deben ser exactamente
+                         10 dígitos del 0 al 9.
+                         maxlength limita la entrada a 10 caracteres -->
+                    <input type="tel"
+                           id="telefono"
+                           name="telefono"
+                           placeholder="10 dígitos"
+                           pattern="[0-9]{10}"
+                           maxlength="10"
+                           required>
+
+                    <!-- CAMPO 6: SERVICIO SOLICITADO -->
+
+                    <!-- Etiqueta para identificar el servicio veterinario -->
+                    <label for="servicio">
+                        Servicio solicitado
+                    </label>
+
+                    <!-- Lista desplegable con los servicios disponibles -->
+                    <select id="servicio" name="servicio" required>
+
+                        <!-- Opción inicial para indicar que se debe seleccionar -->
+                        <option value="">Selecciona un servicio</option>
+
+                        <!-- Servicios que ofrece la veterinaria -->
+                        <option value="Consulta médica">Consulta médica</option>
+                        <option value="Vacunación">Vacunación</option>
+                        <option value="Estética">Estética animal</option>
+                        <option value="Desparasitación">Desparasitación</option>
+                        <option value="Cirugía">Cirugía</option>
+                        <option value="Urgencias">Urgencias</option>
+
+                    </select>
+
+                    <!-- CAMPO 7: FECHA DE LA CITA -->
+
+                    <!-- Etiqueta que identifica la fecha solicitada -->
+                    <label for="fecha">
+                        Fecha de la cita
+                    </label>
+
+                    <!-- Campo de tipo date que permite seleccionar
+                         una fecha mediante el calendario del navegador.
+                         required obliga a seleccionar una fecha -->
+                    <input type="date"
+                           id="fecha"
+                           name="fecha"
+                           required>
+
+                    <!-- CAMPO 8: COMENTARIOS ADICIONALES -->
+
+                    <!-- Etiqueta para identificar el área de comentarios -->
+                    <label for="mensaje">
+                        Comentarios adicionales
+                    </label>
+
+                    <!-- Área de texto para describir el motivo de la consulta.
+                         placeholder muestra una indicación al usuario.
+                         maxlength limita el texto a 500 caracteres -->
+                    <textarea id="mensaje"
+                              name="mensaje"
+                              placeholder="Describe brevemente el motivo de tu cita"
+                              maxlength="500"></textarea>
+
+                    <!-- =================================
+                         8. BOTÓN DE ENVÍO
+                         ================================= -->
+
+                    <!-- Botón que ejecuta el evento submit del formulario.
+                         btn aplica el estilo de Bootstrap.
+                         btn-primary establece el color azul.
+                         w-100 hace que ocupe el ancho completo -->
+                    <button type="submit"
+                            class="btn btn-primary w-100">
+
+                        <!-- Texto que aparece dentro del botón -->
+                        Enviar solicitud
+
+                    </button>
+
+                    <!-- =================================
+                         9. ÁREA DE MENSAJES
+                         ================================= -->
+
+                    <!-- Contenedor inicialmente vacío donde JavaScript
+                         mostrará los mensajes de confirmación o error.
+
+                         id permite localizarlo desde JavaScript.
+                         mt-3 agrega un margen superior.
+                         role status y aria-live polite permiten
+                         anunciar los cambios a lectores de pantalla. -->
+                    <div id="mensajeResultado"
+                         class="mt-3"
+                         role="status"
+                         aria-live="polite">
+                    </div>
+
+                <!-- Cierre del formulario -->
+                </form>
+
+                <section class="crud-citas" aria-labelledby="titulo-registros">
+                    <div class="seccion-titulo">
+                        <span class="subtitulo">Administración</span>
+                        <h2 id="titulo-registros">Citas registradas</h2>
+                        <p>Consulta, modifica o elimina solicitudes almacenadas en MySQL.</p>
+                    </div>
+                    <div id="estadoCrud" class="mensaje-crud" role="status" aria-live="polite"></div>
+                    <div class="tabla-responsive">
+                        <table class="tabla-citas">
+                            <thead>
+                                <tr>
+                                    <th>ID</th><th>Propietario</th><th>Mascota</th><th>Especie</th>
+                                    <th>Servicio</th><th>Fecha</th><th>Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tablaCitas">
+                                <tr><td colspan="7">Cargando registros...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+            <!-- Cierre del contenedor principal -->
+            </div>
+
+        <!-- Cierre de la sección de contacto -->
+        </section>
+
+    <!-- Cierre del contenido principal -->
+    </main>
+
+    <!-- =========================================
+         10. PIE DE PÁGINA
+         ========================================= -->
+
+    <!-- Contiene el nombre de la veterinaria,
+         su descripción y los derechos reservados -->
+    <footer class="footer">
+
+        <!-- Nombre de la clínica veterinaria -->
+        <p><strong>VetCare - Clínica Veterinaria</strong></p>
+
+        <!-- Mensaje institucional de la veterinaria -->
+        <p>Comprometidos con la salud y felicidad de tus mascotas.</p>
+
+        <!-- Símbolo HTML de derechos reservados.
+             El span permite que JavaScript coloque
+             automáticamente el año actual -->
+        <p>
+            &copy;
+            <span class="anio-actual"></span>
+            VetCare. Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+    <!-- =========================================
+         11. CONEXIÓN CON JAVASCRIPT DE BOOTSTRAP
+         ========================================= -->
+
+    <!-- Importa las funciones de Bootstrap necesarias
+         para los componentes interactivos de la biblioteca -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- =========================================
+         12. CONEXIÓN CON JAVASCRIPT PROPIO
+         ========================================= -->
+
+    <!-- Vincula el archivo script.js que contiene las funciones
+         de validación del formulario, almacenamiento local
+         y actualización del año del pie de página.
+
+         ../ permite regresar a la carpeta principal
+         y acceder a la carpeta Javascript -->
+    <script src="../Javascript/config.js"></script>
+    <script src="../Javascript/script.js"></script>
+
+<!-- Cierre del cuerpo del documento -->
+</body>
+
+<!-- Cierre del documento HTML -->
+</html>

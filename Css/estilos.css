@@ -1,0 +1,578 @@
+
+/* =============================================
+   1. CONFIGURACIÓN GENERAL DEL DOCUMENTO
+   ============================================= */
+
+/* Selector universal: aplica estas propiedades a todos los elementos HTML */
+* {
+    margin: 0;              /* Elimina los márgenes predeterminados */
+    padding: 0;             /* Elimina los espacios internos predeterminados */
+    box-sizing: border-box; /* Incluye padding y bordes dentro del tamaño total */
+}
+
+/* Configuración general del elemento HTML */
+html {
+    scroll-behavior: smooth; /* Activa el desplazamiento suave entre secciones */
+}
+
+/* Estilos generales del cuerpo de todas las páginas */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif; /* Establece la tipografía principal */
+    background-color: #f7fafc; /* Define el color de fondo general */
+    color: #334155;            /* Establece el color predeterminado del texto */
+    line-height: 1.6;          /* Define el espacio vertical entre líneas de texto */
+}
+
+
+/* =============================================
+   2. VARIABLES DE COLORES PRINCIPALES
+   ============================================= */
+
+/* :root permite declarar variables globales disponibles en todo el CSS */
+:root {
+    --azul: #123b50;           /* Azul oscuro utilizado en encabezados */
+    --azul-claro: #1e6075;     /* Azul claro para degradados y fondos */
+    --turquesa: #22a6a1;       /* Turquesa utilizado en botones */
+    --turquesa-hover: #188c88; /* Turquesa más oscuro para efectos al pasar el cursor */
+    --blanco: #ffffff;         /* Color blanco para textos y fondos */
+    --gris: #64748b;           /* Gris utilizado en textos secundarios */
+    --fondo: #f1f7f8;          /* Color claro para secciones de contenido */
+}
+
+
+/* =============================================
+   3. ENCABEZADO PRINCIPAL
+   ============================================= */
+
+/* Diseña la barra superior que contiene el logotipo y el menú */
+.header {
+    background-color: var(--azul); /* Establece el fondo azul oscuro */
+    color: var(--blanco);          /* Define el color blanco para el texto */
+    padding: 15px 7%;              /* Agrega espacio interno vertical y horizontal */
+
+    display: flex;                 /* Activa Flexbox para organizar los elementos */
+    justify-content: space-between; /* Distribuye los elementos entre ambos extremos */
+    align-items: center;           /* Centra verticalmente los elementos */
+
+    flex-wrap: wrap;               /* Permite que los elementos bajen de línea */
+    gap: 15px;                     /* Establece separación entre los elementos */
+}
+
+/* Estilos del logotipo de VetCare */
+.logo {
+    font-size: 27px;               /* Establece el tamaño de las letras */
+    font-weight: bold;             /* Aplica negritas al logotipo */
+    letter-spacing: 1px;           /* Aumenta la separación entre letras */
+    color: var(--blanco);          /* Establece el color blanco */
+    text-decoration: none;         /* Elimina el subrayado del enlace */
+}
+
+/* Cambia el color de la palabra CARE dentro del logotipo */
+.logo span {
+    color: #55d6cf;                /* Aplica un tono turquesa */
+}
+
+
+/* =============================================
+   4. MENÚ DE NAVEGACIÓN CON FLEXBOX
+   ============================================= */
+
+/* Organiza horizontalmente los enlaces del menú */
+.menu {
+    display: flex;                 /* Activa Flexbox para alinear los enlaces */
+    align-items: center;           /* Centra verticalmente los enlaces */
+    justify-content: center;       /* Centra horizontalmente los elementos */
+    flex-wrap: wrap;               /* Permite acomodar los enlaces en varias líneas */
+    gap: 25px;                     /* Establece separación entre cada enlace */
+}
+
+/* Estilos individuales de los enlaces del menú */
+.menu a {
+    color: var(--blanco);          /* Establece el color blanco de los enlaces */
+    text-decoration: none;         /* Elimina el subrayado */
+    font-size: 15px;               /* Define el tamaño de la letra */
+    transition: color 0.3s;        /* Suaviza el cambio de color durante 0.3 segundos */
+}
+
+/* Aplica un efecto cuando el cursor pasa sobre un enlace
+   o cuando el enlace corresponde a la página actual */
+.menu a:hover,
+.menu a.activo {
+    color: #55d6cf;                /* Cambia el enlace a color turquesa */
+}
+
+
+/* =============================================
+   5. BOTONES PERSONALIZADOS DE VETCARE
+   ============================================= */
+
+/* Define la apariencia general de los botones personalizados */
+.btn-vetcare {
+    background-color: var(--turquesa); /* Establece el fondo turquesa */
+    color: white;                      /* Establece el texto blanco */
+    border: none;                      /* Elimina los bordes predeterminados */
+    padding: 11px 23px;                 /* Agrega espacio interno al botón */
+    border-radius: 7px;                 /* Redondea las esquinas */
+    text-decoration: none;              /* Elimina el subrayado si es un enlace */
+    display: inline-block;              /* Permite aplicar dimensiones y padding */
+    font-weight: 600;                   /* Aplica un grosor seminegrita */
+    transition: 0.3s;                   /* Suaviza los cambios visuales */
+}
+
+/* Efecto visual del botón cuando el cursor pasa sobre él */
+.btn-vetcare:hover {
+    background-color: var(--turquesa-hover); /* Oscurece el fondo del botón */
+    color: white;                           /* Conserva el texto blanco */
+}
+
+
+/* =============================================
+   6. SECCIÓN PRINCIPAL O HERO
+   ============================================= */
+
+/* Diseña la sección de bienvenida de la página principal */
+.hero {
+    min-height: 510px; /* Establece una altura mínima de 510 píxeles */
+
+    /* Combina un degradado oscuro con la imagen de portada.
+       El degradado permite que el texto blanco sea más legible.
+       center posiciona la imagen y cover cubre todo el contenedor. */
+    background: linear-gradient(
+        90deg,
+        rgba(18,59,80,.94),
+        rgba(18,59,80,.45)
+    ), url('../Imagenes/portada.jpg') center/cover no-repeat;
+
+    display: flex;          /* Activa Flexbox para organizar el contenido */
+    align-items: center;    /* Centra verticalmente el contenido */
+    padding: 60px 9%;       /* Agrega espacio interno alrededor del contenido */
+    color: white;           /* Establece el color blanco para los textos */
+}
+
+/* Limita el ancho del contenido dentro de la sección principal */
+.hero-contenido {
+    max-width: 600px; /* Evita que el texto ocupe demasiado espacio horizontal */
+}
+
+/* Estilos del título principal de bienvenida */
+.hero h1 {
+    font-size: clamp(35px, 5vw, 55px);
+    /* Ajusta el tamaño del título según la pantalla:
+       mínimo 35px, valor adaptable 5vw y máximo 55px */
+
+    line-height: 1.15;  /* Reduce el espacio vertical entre líneas */
+    margin-bottom: 20px; /* Separa el título del siguiente elemento */
+}
+
+/* Estilos del texto descriptivo de la sección principal */
+.hero p {
+    font-size: 18px;    /* Establece el tamaño del texto */
+    margin-bottom: 25px; /* Separa el párrafo de los botones */
+}
+
+
+/* =============================================
+   7. CONTENEDORES Y SECCIONES GENERALES
+   ============================================= */
+
+/* Define el contenedor que limita el ancho del contenido de las páginas */
+.contenedor {
+    width: 88%;         /* Ocupa el 88% del ancho disponible */
+    max-width: 1200px;  /* Evita que crezca demasiado en pantallas grandes */
+    margin: auto;       /* Centra horizontalmente el contenedor */
+}
+
+/* Establece el espacio vertical de las diferentes secciones */
+.seccion {
+    padding: 70px 0; /* Agrega 70px arriba y abajo, sin espacio lateral */
+}
+
+/* Centra los títulos y descripciones de las secciones */
+.seccion-titulo {
+    text-align: center; /* Alinea el contenido al centro */
+    margin-bottom: 40px; /* Separa el título del contenido siguiente */
+}
+
+/* Estilos de los títulos secundarios de cada sección */
+.seccion-titulo h2 {
+    color: var(--azul);  /* Aplica el color azul oscuro */
+    font-size: 32px;     /* Define el tamaño del título */
+    margin-bottom: 10px; /* Separa el título del texto descriptivo */
+}
+
+/* Estilos de los párrafos descriptivos de las secciones */
+.seccion-titulo p {
+    color: var(--gris); /* Utiliza el color gris para el texto secundario */
+}
+
+
+/* =============================================
+   8. TARJETAS DE CONTENIDO CON FLEXBOX
+   ============================================= */
+
+/* Organiza las tarjetas de servicios mediante Flexbox */
+.tarjetas {
+    display: flex;              /* Activa Flexbox para distribuir las tarjetas */
+    justify-content: center;    /* Centra las tarjetas horizontalmente */
+    align-items: stretch;       /* Hace que las tarjetas se estiren verticalmente */
+    flex-wrap: wrap;             /* Permite que las tarjetas bajen de línea */
+    gap: 25px;                   /* Establece separación entre las tarjetas */
+}
+
+/* Define la apariencia de cada tarjeta */
+.tarjeta {
+    background: white;           /* Establece el fondo blanco */
+    border-radius: 12px;         /* Redondea las esquinas */
+    overflow: hidden;            /* Oculta el contenido que sobresale del borde */
+
+    flex: 1 1 260px;
+    /* Permite que la tarjeta crezca y se reduzca.
+       Su tamaño base será de 260px */
+
+    max-width: 360px;            /* Limita el ancho máximo de cada tarjeta */
+
+    box-shadow: 0 5px 18px rgba(0,0,0,.07);
+    /* Agrega una sombra ligera alrededor de la tarjeta */
+
+    transition: transform .3s;   /* Suaviza el movimiento de la tarjeta */
+}
+
+/* Efecto de elevación al pasar el cursor sobre una tarjeta */
+.tarjeta:hover {
+    transform: translateY(-6px);
+    /* Desplaza la tarjeta 6 píxeles hacia arriba */
+}
+
+/* Define las dimensiones de las imágenes dentro de las tarjetas */
+.tarjeta img {
+    width: 100%;       /* Hace que la imagen ocupe todo el ancho */
+    height: 210px;     /* Establece una altura fija */
+    object-fit: cover; /* Recorta la imagen para cubrir el espacio sin deformarla */
+}
+
+/* Establece el espacio interno del contenido de las tarjetas */
+.tarjeta-contenido {
+    padding: 22px; /* Separa el texto de los bordes de la tarjeta */
+}
+
+/* Estilos de los títulos de las tarjetas */
+.tarjeta h3 {
+    color: var(--azul);  /* Aplica el color azul oscuro */
+    margin-bottom: 10px; /* Separa el título del párrafo */
+}
+
+
+/* =============================================
+   9. BANNER DE LAS PÁGINAS SECUNDARIAS
+   ============================================= */
+
+/* Diseña la franja superior de las páginas Nosotros,
+   Servicios, Galería y Contacto */
+.banner-pagina {
+    background: linear-gradient(
+        120deg,
+        var(--azul),
+        var(--azul-claro)
+    );
+    /* Genera un degradado entre dos tonos de azul */
+
+    color: white;       /* Establece los textos en color blanco */
+    text-align: center; /* Centra el contenido */
+    padding: 75px 20px; /* Define el espacio interno del banner */
+}
+
+/* Estilos del título del banner */
+.banner-pagina h1 {
+    font-size: 38px;    /* Establece el tamaño del título */
+    margin-bottom: 10px; /* Separa el título del texto */
+}
+
+/* Estilos de la descripción del banner */
+.banner-pagina p {
+    color: #dbeafe; /* Utiliza un tono azul muy claro */
+}
+
+
+/* =============================================
+   10. CONTENIDO DE LA PÁGINA NOSOTROS
+   ============================================= */
+
+/* Distribuye la imagen y el texto mediante Flexbox */
+.nosotros-contenido {
+    display: flex;          /* Activa Flexbox para organizar los elementos */
+    align-items: center;    /* Centra verticalmente la imagen y el texto */
+    gap: 40px;               /* Establece separación entre ambos elementos */
+    flex-wrap: wrap;         /* Permite acomodarlos en varias líneas */
+}
+
+/* Configura la imagen de la sección Nosotros */
+.nosotros-contenido img {
+    flex: 1 1 350px;        /* Permite adaptar el tamaño de la imagen */
+    width: 100%;            /* Ocupa todo el ancho disponible */
+    max-width: 500px;       /* Limita su ancho máximo */
+    height: 340px;          /* Establece una altura fija */
+    object-fit: cover;      /* Evita deformaciones al ajustar la imagen */
+    border-radius: 12px;    /* Redondea las esquinas */
+}
+
+/* Define el espacio que puede ocupar el texto de Nosotros */
+.nosotros-texto {
+    flex: 1 1 350px; /* Permite que el texto crezca o se reduzca */
+}
+
+/* Estilos del título dentro del texto de Nosotros */
+.nosotros-texto h2 {
+    color: var(--azul);  /* Aplica el color azul oscuro */
+    margin-bottom: 15px; /* Separa el título del párrafo */
+}
+
+
+/* =============================================
+   11. GALERÍA DE IMÁGENES CON CSS GRID
+   ============================================= */
+
+/* Organiza las fotografías de la galería en una cuadrícula */
+.galeria {
+    display: grid; /* Activa CSS Grid para distribuir las imágenes */
+
+    grid-template-columns: repeat(3, 1fr);
+    /* Crea tres columnas del mismo tamaño.
+       1fr representa una fracción del espacio disponible */
+
+    gap: 20px; /* Establece separación entre filas y columnas */
+}
+
+/* Configura las imágenes individuales de la galería */
+.galeria img {
+    width: 100%;          /* Ocupa todo el ancho de su columna */
+    height: 250px;        /* Establece una altura fija */
+    object-fit: cover;    /* Ajusta la imagen sin deformarla */
+    border-radius: 10px;  /* Redondea las esquinas */
+    transition: transform .3s; /* Suaviza el efecto de movimiento */
+}
+
+/* Efecto de acercamiento al pasar el cursor sobre una fotografía */
+.galeria img:hover {
+    transform: scale(1.03);
+    /* Aumenta ligeramente el tamaño de la imagen */
+}
+
+
+/* =============================================
+   12. FORMULARIOS
+   ============================================= */
+
+/* Define el contenedor principal del formulario de contacto */
+.formulario {
+    background: white;  /* Establece el fondo blanco */
+    padding: 30px;      /* Agrega espacio interno */
+    border-radius: 12px; /* Redondea las esquinas */
+    max-width: 750px;   /* Limita el ancho máximo del formulario */
+    margin: auto;       /* Centra horizontalmente el formulario */
+
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+    /* Agrega una sombra ligera para destacar el formulario */
+}
+
+/* Estilos de las etiquetas de los campos del formulario */
+.formulario label {
+    font-weight: 600;       /* Aplica un grosor seminegrita */
+    color: var(--azul);     /* Establece el color azul */
+    margin-bottom: 6px;     /* Separa la etiqueta del campo */
+}
+
+/* Aplica los mismos estilos a los campos de entrada,
+   listas desplegables y áreas de texto */
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;                  /* Ocupa todo el ancho disponible */
+    padding: 12px;                /* Agrega espacio interno */
+    border: 1px solid #cbd5e1;    /* Define un borde gris claro */
+    border-radius: 6px;           /* Redondea las esquinas */
+    margin-bottom: 17px;          /* Separa los campos entre sí */
+}
+
+/* Cambia la apariencia de los campos cuando el usuario los selecciona */
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+    outline: none; /* Elimina el contorno predeterminado del navegador */
+
+    border-color: var(--turquesa);
+    /* Cambia el borde a color turquesa */
+
+    box-shadow: 0 0 0 3px rgba(34,166,161,.12);
+    /* Agrega un resplandor ligero para indicar el campo activo */
+}
+
+/* Configuración específica del área de texto */
+.formulario textarea {
+    resize: vertical; /* Permite modificar su altura, pero no su ancho */
+    min-height: 110px; /* Establece una altura mínima */
+}
+
+
+/* =============================================
+   13. INFORMACIÓN DE CONTACTO
+   ============================================= */
+
+/* Organiza las tarjetas de información de contacto */
+.contacto-info {
+    display: flex;          /* Activa Flexbox para distribuir las tarjetas */
+    justify-content: center; /* Centra horizontalmente las tarjetas */
+    flex-wrap: wrap;         /* Permite que las tarjetas bajen de línea */
+    gap: 25px;               /* Establece separación entre tarjetas */
+    margin-bottom: 35px;     /* Separa las tarjetas del contenido siguiente */
+}
+
+/* Estilos de cada tarjeta de información */
+.contacto-card {
+    background: white;        /* Establece el fondo blanco */
+    padding: 25px;            /* Agrega espacio interno */
+    border-radius: 10px;      /* Redondea las esquinas */
+    text-align: center;       /* Centra el texto */
+    flex: 1 1 200px;           /* Permite adaptar el tamaño de cada tarjeta */
+
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+    /* Agrega una sombra ligera */
+}
+
+/* Estilos de los títulos de las tarjetas de contacto */
+.contacto-card h3 {
+    color: var(--azul);  /* Aplica el color azul oscuro */
+    margin-bottom: 10px; /* Separa el título del contenido */
+}
+
+
+/* =============================================
+   14. PIE DE PÁGINA
+   ============================================= */
+
+/* Diseña el pie de página que aparece al final de cada documento */
+.footer {
+    background: var(--azul); /* Establece el fondo azul oscuro */
+    color: white;            /* Define el color blanco del texto */
+    text-align: center;      /* Centra el contenido */
+    padding: 28px 15px;      /* Agrega espacio interno */
+}
+
+/* Configura los párrafos que aparecen en el pie de página */
+.footer p {
+    margin: 5px 0;       /* Agrega separación vertical entre párrafos */
+    color: #dbeafe;      /* Utiliza un tono azul claro */
+}
+
+
+/* =============================================
+   15. DISEÑO RESPONSIVO PARA TABLETS
+   ============================================= */
+
+/* Estas reglas se aplican cuando la pantalla mide
+   768 píxeles de ancho o menos */
+@media (max-width: 768px) {
+
+    /* Cambia la distribución del encabezado a vertical */
+    .header {
+        flex-direction: column; /* Coloca el logotipo y menú en columna */
+        padding: 20px;           /* Ajusta el espacio interno */
+    }
+
+    /* Reduce la separación entre enlaces del menú */
+    .menu {
+        gap: 15px;
+    }
+
+    /* Reduce la altura y el espacio interno del banner principal */
+    .hero {
+        min-height: 430px;
+        padding: 45px 7%;
+    }
+
+    /* Cambia la galería de tres a dos columnas */
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Coloca la imagen y el texto de Nosotros en columna */
+    .nosotros-contenido {
+        flex-direction: column;
+    }
+}
+
+
+/* =============================================
+   16. DISEÑO RESPONSIVO PARA CELULARES
+   ============================================= */
+
+/* Estas reglas se aplican cuando la pantalla mide
+   480 píxeles de ancho o menos */
+@media (max-width: 480px) {
+
+    /* Coloca los enlaces del menú uno debajo del otro */
+    .menu {
+        flex-direction: column;
+        gap: 12px; /* Reduce la separación vertical entre enlaces */
+    }
+
+    /* Ajusta la sección principal para pantallas pequeñas */
+    .hero {
+        min-height: 400px;       /* Establece una altura mínima */
+        text-align: center;      /* Centra los textos */
+        justify-content: center; /* Centra horizontalmente el contenido Flexbox */
+    }
+
+    /* Reduce el tamaño del título principal */
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    /* Reduce los espacios verticales de las secciones */
+    .seccion {
+        padding: 45px 0;
+    }
+
+    /* Reduce el tamaño de los títulos secundarios */
+    .seccion-titulo h2 {
+        font-size: 26px;
+    }
+
+    /* Organiza la galería en una sola columna */
+    .galeria {
+        grid-template-columns: 1fr;
+        /* Cada imagen ocupa una fila completa */
+    }
+
+    /* Ajusta la altura de las fotografías en celulares */
+    .galeria img {
+        height: 230px;
+    }
+
+    /* Reduce el espacio interno del formulario */
+    .formulario {
+        padding: 20px;
+    }
+
+    /* Reduce el tamaño del título de las páginas secundarias */
+    .banner-pagina h1 {
+        font-size: 30px;
+    }
+}
+
+
+
+/* =========================================
+   INTEGRACIÓN PRÁCTICA 7: CRUD Y EVENTOS
+   ========================================= */
+.crud-citas { margin: 3rem auto 1rem; width: 100%; }
+.tabla-responsive { width: 100%; overflow-x: auto; border-radius: 12px; }
+.tabla-citas { width: 100%; min-width: 760px; border-collapse: collapse; background: #fff; }
+.tabla-citas th, .tabla-citas td { padding: 12px 14px; border-bottom: 1px solid #dce7ea; text-align: left; }
+.tabla-citas th { background: #123b50; color: #fff; }
+.tabla-citas tr:hover td { background: #f1f8f9; }
+.tabla-citas button { margin: 3px; padding: 7px 11px; border: 0; border-radius: 6px; cursor: pointer; }
+.btn-editar { background: #d8eef0; color: #123b50; }
+.btn-eliminar { background: #fbe2e2; color: #9b2424; }
+.mensaje-crud { min-height: 24px; margin: 10px 0; font-weight: 600; }
+.eventos-controles { display: flex; flex-wrap: wrap; gap: 12px; margin: 1.5rem 0; }
+.imagen-evento { display: block; width: min(100%, 650px); max-height: 360px; object-fit: cover; border-radius: 16px; margin: 1.5rem auto; }

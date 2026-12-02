@@ -1,0 +1,35 @@
+VETCARE - PRACTICA 7 | LOCAL + VERCEL + RENDER
+
+REQUISITOS
+- Node.js y npm
+- MySQL local para desarrollo
+- Para producción: un servidor MySQL accesible desde Render (Render no puede conectarse a localhost de tu PC).
+
+LOCAL
+1. Ejecuta database.sql en MySQL Workbench.
+2. Copia .env.example como .env y configura las credenciales locales.
+3. En la carpeta del proyecto ejecuta npm install y npm start.
+4. Abre http://localhost:3000.
+5. Javascript/config.js debe conservar window.VETCARE_API_URL = "";
+
+PUBLICACION
+1. Sube el proyecto a GitHub. No subas .env ni contraseñas.
+2. En Vercel importa el repositorio como proyecto estático. No requiere comando de build; la configuración vercel.json envía / a Html/index.html.
+3. En Render crea un Web Service desde el mismo repositorio. Root Directory: VetCare (si el repositorio contiene esta carpeta; si VetCare es la raíz del repositorio, déjalo vacío). Build Command: npm install. Start Command: npm start.
+4. En Render configura DB_HOST, DB_PORT, DB_USER, DB_PASSWORD, DB_NAME y DB_SSL con los datos de tu proveedor MySQL externo. No uses localhost: localhost en Render significa el propio contenedor de Render, no tu computadora. DB_SSL=true solo si tu proveedor requiere TLS.
+5. En Render agrega FRONTEND_URL con el dominio exacto de Vercel, por ejemplo https://mi-vetcare.vercel.app. Si usas dominio personalizado, inclúyelo también separado por coma.
+6. Copia la URL pública de Render y colócala en Javascript/config.js: window.VETCARE_API_URL = "https://TU-SERVICIO.onrender.com"; (sin barra final). Guarda, sube el cambio a GitHub y espera el nuevo despliegue de Vercel.
+7. Prueba https://TU-SERVICIO.onrender.com/api/health. Debe responder status ok y database connected.
+
+IMPORTANTE SOBRE MYSQL EN LA NUBE
+- Tu MySQL instalado en Windows sirve para trabajar localmente, pero Render no puede acceder a él mediante localhost. Para producción contrata/usa una instancia MySQL administrada o un servidor MySQL con acceso remoto seguro.
+- Autoriza las conexiones entrantes desde Render según las reglas de red de tu proveedor. No expongas MySQL a toda Internet si puedes restringir IPs.
+- Ejecuta database.sql en la instancia MySQL de producción también.
+- No subas .env. Las variables de producción se configuran en Render > Environment.
+
+API CRUD
+GET /api/citas | POST /api/citas | PUT /api/citas/:id | DELETE /api/citas/:id
+GET /api/health
+
+SEGURIDAD
+Este proyecto es una práctica académica y no incluye autenticación de administradores. No publiques datos personales reales ni lo uses como sistema clínico de producción sin autenticación, autorización, validación adicional, copias de seguridad y protección de datos.
